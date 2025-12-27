@@ -1,0 +1,30 @@
+[
+  {
+    "name": "transformer",
+    "device": "cpu",
+    "elapsed_sec": 12.27,
+    "test_loss": 0.3609,
+    "stdout_tail": "[transformer] epoch 1/5 train_loss=3.3134\n[transformer] epoch 2/5 train_loss=2.1970\n[transformer] epoch 3/5 train_loss=1.3403\n[transformer] epoch 4/5 train_loss=0.8101\n[transformer] epoch 5/5 train_loss=0.5282\n[transformer] test_loss=0.3609"
+  },
+  {
+    "name": "transformer_rope",
+    "device": "cpu",
+    "elapsed_sec": 10.42,
+    "test_loss": 0.3561,
+    "stdout_tail": "[transformer_rope] epoch 1/5 train_loss=3.2945\n[transformer_rope] epoch 2/5 train_loss=2.1470\n[transformer_rope] epoch 3/5 train_loss=1.3550\n[transformer_rope] epoch 4/5 train_loss=0.8370\n[transformer_rope] epoch 5/5 train_loss=0.5481\n[transformer_rope] test_loss=0.3561"
+  },
+  {
+    "name": "transformer_sp",
+    "device": "cpu",
+    "elapsed_sec": 10.23,
+    "test_loss": 0.7123,
+    "stdout_tail": "[transformer_sp] epoch 1/5 train_loss=4.6917\n[transformer_sp] epoch 2/5 train_loss=3.2674\n[transformer_sp] epoch 3/5 train_loss=2.2975\n[transformer_sp] epoch 4/5 train_loss=1.5536\n[transformer_sp] epoch 5/5 train_loss=1.0380\n[transformer_sp] test_loss=0.7123"
+  },
+  {
+    "name": "mamba",
+    "device": "cpu",
+    "elapsed_sec": 5.62,
+    "test_loss": 2.0181,
+    "stdout_tail": "[mamba] epoch 1/5 train_loss=3.7086\n[mamba] epoch 2/5 train_loss=3.3860\n[mamba] epoch 3/5 train_loss=3.0552\n[mamba] epoch 4/5 train_loss=2.6899\n[mamba] epoch 5/5 train_loss=2.3273\n[mamba] test_loss=2.0181"
+  }
+]
